@@ -13,11 +13,11 @@ The **Control room** is where your people see and run it all.
 
 > [!NOTE]
 > **Vidai 1.0 is a new installation.** It doesn't upgrade 0.8 in place.
-> Moving from 0.8? [Contact us](https://vidai.uk/contact) and we'll help.
+> Moving from 0.8? [Contact us](https://vidaicontrol.com/contact) and we'll help.
 
 [**Download Community**](https://github.com/vidaiUK/vidai-quickstart/releases/latest)
-&nbsp;·&nbsp; [Documentation](https://docs.vidai.uk)
-&nbsp;·&nbsp; [Talk to us](https://vidai.uk/contact)
+&nbsp;·&nbsp; [Documentation](https://docs.vidaicontrol.com)
+&nbsp;·&nbsp; [Talk to us](https://vidaicontrol.com/contact)
 
 ---
 
@@ -81,13 +81,13 @@ docker compose up -d
 ```
 
 Open the Control room at the address you gave `setup.sh` and sign in. The full guide is
-[Install Vidai](https://docs.vidai.uk/get-started/install/).
+[Install Vidai](https://docs.vidaicontrol.com/get-started/install/).
 
 ---
 
 ## Verify What You Run
 
-Every release is signed by Vidai UK Limited. The key is at [vidai.uk/cosign](https://vidai.uk/cosign).
+Every release is signed by Vidai UK Limited. The key is at [vidai.uk/cosign](https://vidaicontrol.com/cosign).
 
 ```sh
 curl -o cosign.pub https://vidai.uk/.well-known/cosign.pub
@@ -103,9 +103,9 @@ Optional: Vidai runs the same either way.
 
 | | |
 |---|---|
-| Documentation | https://docs.vidai.uk |
+| Documentation | https://docs.vidaicontrol.com |
 | Problems with a release | [Open an issue](https://github.com/vidaiUK/vidai-quickstart/issues) |
-| Enterprise, licences, moving from 0.8 | https://vidai.uk/contact |
+| Enterprise, licences, moving from 0.8 | https://vidaicontrol.com/contact |
 | Security | security@vidai.uk |
 | Everything else | support@vidai.uk |
 
